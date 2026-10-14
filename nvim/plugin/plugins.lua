@@ -18,9 +18,9 @@ require("nightfox").setup({
       white = { base = "#F2F4F8", bright = "#F3F5F9", dim = "#CDCFD2" },
 
       comment = "#636A72",
-      -- bg0 = "#0B0E14",
-      -- bg1 = "#0B0E14",
-      bg0 = "#161616",
+      bg0 = "#0B0E14",
+      bg1 = "#0B0E14",
+      -- bg0 = "#161616",
     },
   },
 })
